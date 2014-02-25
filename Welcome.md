@@ -1,13 +1,12 @@
 Omtk is a suite of production pipeline tools for maya.
-The goal of the project is to build pythonic solutions to maya tasks that aren't intrusive to other pipelines.
+The goal of the project is to develop pythonic solution to traditional problems/tasks in maya.
+Omtk is lightweight and unintrusive to other pipelines.
 
-### rigging.autorig
+### omtk.rigging.autorig
 An node-base autorig that store itself in a network of maya nodes.
 
-### libs.libSerialization
+### omtk.libs.libSerialization
 A set of tools that serialize/deserialize python objects in various formats (maya nodes, json, yaml, xml, etc)
-
-### Todo:
-- libSerialization: Implement unique id to link to original python object.
-- libSerialization: Implement 'update' method to prevent re-serializing everything (dirtybit?)
-- libSerialization: Add export method for json, yaml and xml
+* todo: Implement unique id to link to original python object.
+* todo: Implement 'update' method to prevent re-serializing everything (dirtybit?)
+* todo: Add export method for json, yaml and xml
