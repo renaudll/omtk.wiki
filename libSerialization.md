@@ -1,4 +1,4 @@
-# from omtk.libs import libSerialization
+# omtk.libs.libSerialization
 
 libSerialization allow any python data (including objects) to be serialized in various ways.
 This is possible via a process that convert the data back and forth in a simpler format.
