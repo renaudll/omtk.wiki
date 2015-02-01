@@ -8,11 +8,12 @@ The syntax of libFormula try to always be compatible with [WolfgramAlpha](http:/
 ([see on WolfgramAlpha](http://www.wolframalpha.com/input/?i=1+%2F+%28e%5E%28x%5E2%29))
 ```
 # ex: creating a bell-curve type squash 
+import pymel.core as pymel
 import math
-from omtk.rigging import formulaParser
-loc, locs = pymel.polysphere()
+from omtk.libs import libFormula
+loc, locs = pymel.polySphere()
 stretch = loc.sy
-squash = formulaParser.parse("1 / (e^(x^2))", e=math.e, x=stretch)
+squash = libFormula.parse("1 / (e^(x^2))", e=math.e, x=stretch)
 pymel.connectAttr(squash, loc.sx)
 pymel.connectAttr(squash, loc.sz)
 ```
