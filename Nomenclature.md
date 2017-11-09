@@ -1,12 +1,10 @@
 A nomenclature is something that always vary from studios to studios.
 To handle that variation, omtk provide a Nomenclature class that can be customized to match all studio needs.
 
+# Usage
 
-# Internals
 To name objects, omtk use *tokens* separated using *separator* (generally ``_``).
 A good pratice is to use a token per component.
-
-.. code-block:: python
 
     >>> name = Nomenclature(')
     >>> print(name)
@@ -20,14 +18,11 @@ A good pratice is to use a token per component.
 
 Use sub-tokens to identify sub-component, per example ``nose_snear_jnt``.
 
-
 Note that hyerarchy in Maya can also suggest encapsulation, however it is often used for other purpose like organization and controlling transforms.
 
 # Prefix and Suffixes
 It is common to see a studio nomenclature where specific tokens are always at the start or the end of a string.
 By defining the ``KNOWN_SUFFIXES`` static property, recognised tokens will always be before normal tokens.
-
-    .. code-block:: python
 
         class MyNomenclature(Nomenclature):
             KNOWN_SUFFIXES = ('ctrl', 'geo', 'jnt')
@@ -40,8 +35,6 @@ By defining the ``KNOWN_SUFFIXES`` static property, recognised tokens will alway
 
 By defining the ``KNOWN_PREFIXES`` static property, recognised tokens will always be after normal tokens.
 
-    .. code-block:: python
-
         class MyNomenclature(Nomenclature):
             KNOWN_PREFIX = ('ctrl', 'geo', 'jnt')
 
@@ -53,8 +46,6 @@ By defining the ``KNOWN_PREFIXES`` static property, recognised tokens will alway
 
 Finally, you can always define one-time suffix using the ``add_suffix`` or ``add_prefix`` method.
 
-    .. code-block:: python
-
         >>> name = Nomenclature('nose')
         >>> name.add_suffix('jnt')
         >>> name.add_prefix('global')
@@ -62,7 +53,8 @@ Finally, you can always define one-time suffix using the ``add_suffix`` or ``add
         'global_nose_jnt'
 
 ## Side
-Side is a special token that is handled by the implementation of Nomenclature.
+
+``side`` is a special token that is handled by the implementation of Nomenclature.
 It is generally defined as ``left`` or ``right`` but can also support any other variation like ``middle``/``upp``/``low``/etc.
 When subclassing BaseClass to implement new side, you'll want to look at get_side_from_token().
 
@@ -78,7 +70,7 @@ Here's an example of subclass that implement the 'M' side for 'Middle':
     >>> nomenclature.resolve('locator')
     'spine_ik_locator_l'
 
-# Separators
+## Separators
 
 TODO
 
