@@ -5,14 +5,39 @@ Use the included rig definitions or write your own!
 
 # Installation
 
-Clone the repository using git.
+Fork and clone the repository using git.
+
+    git clone git@github.com:renaudll/omtk.git
 
 Add the python folder inside your PYTHONPATH.
 
     import sys
     sys.path.append('{omtk}/python'}
 
+# Initialization
+
+    import omtk
+
+If you change a .py file you can reload with:
+
+    omtk.reload_()
+
+If you change a .ui file you can rebuild them with:
+
+    omtk.build_ui_files()
+
+To display the main ui
+
+    omtk.show()
+
+# Understanding
+
+OMTK is built around the compo
+
 # Usage
+
+Use middle-mouse drag to instantiate component in your scene.
+
 The following rules simplify the implementation of the system and must be respected for Omtk to work properly.
 
 - All influences are in a separated hierarchy.
