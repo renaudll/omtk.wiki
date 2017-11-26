@@ -3,6 +3,8 @@ Welcome to the omtk wiki!
 omtk is a lightweight rigging framework that provide a node encapsulation adapter to Maya.
 Use the included rig definitions or write your own!
 
+[[images/screenshot.png]]
+
 # Installation
 
 Fork and clone the repository using git.
