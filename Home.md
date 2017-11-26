@@ -32,7 +32,8 @@ To display the main ui
 
 # Understanding
 
-OMTK is built around the compo
+OMTK is built around the concept of Compound, Module, Nomenclature and Rig.
+See the sub wikis for more information.
 
 # Usage
 
