@@ -11,8 +11,6 @@ As long as you got a 'inn' and 'out' nodes, you can create a compound.
 
 You can then register the component using the following code:
 
-.. code-block:: python
-
     from omtk import component_factory
 
     # create in-scene metadata

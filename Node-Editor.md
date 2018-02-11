@@ -1,4 +1,4 @@
-omtk contain a Node Editor made to replace Maya native implementation. The NodeGraphWidget use [pyflowgraph](https://github.com/EricTRocks/pyflowgraph) to display nodes, attributes and connections.
+OMTK2 Node Editor is built to replace Maya native implementation. The NodeGraphWidget use [pyflowgraph](https://github.com/EricTRocks/pyflowgraph) to display nodes, attributes and connections.
 It use a NodeGraphModel generaly used as a singleton to store scene informations.
 Multiple NodeGraphController bound to this model can interact with multiples NodeGraphView.
 
@@ -28,3 +28,8 @@ Example: Using NodeGraphWidget
     widget = widget_nodegraph.NodeGraphWidget()
     win.setCentralWidget(widget)
     win.show()
+    
+Shortcuts
+
+- ``tab``: Create an instance of a node/component
+- ``f``: Frame selected nodes

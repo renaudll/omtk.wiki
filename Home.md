@@ -10,6 +10,7 @@ Use the included rig definitions or write your own!
 Fork and clone the repository using git.
 
     git clone git@github.com:renaudll/omtk.git
+    git checkout omtk2
 
 Add the python folder inside your PYTHONPATH.
 
@@ -28,16 +29,29 @@ If you change a .ui file you can rebuild them with:
 
     omtk.build_ui_files()
 
+
+# Usage
+
 To display the main ui
 
     omtk.show()
+
+To display the node editor
+
+    omtk.run_macro('show_node_editor')
+
+# Testing
+
+You can run OMTK unit-tests through maya python interpreter.
+
+    mayapy omtk/tests/run.py
 
 # Understanding
 
 OMTK is built around the concept of Compound, Module, Nomenclature and Rig.
 See the sub wikis for more information.
 
-# Usage
+# Recommendations
 
 Use middle-mouse drag to instantiate component in your scene.
 
@@ -62,4 +76,4 @@ Omtk depend or is bundled with multiple small projects, check them out!
 
 # Bugs
 
-Report any bug directly on GitHub, pull requests are welcome!
+Report directly on GitHub, pull requests are welcome!
