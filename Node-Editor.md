@@ -32,4 +32,7 @@ Example: Using NodeGraphWidget
 Shortcuts
 
 - ``tab``: Create an instance of a node/component
+- ``def``: Delete selected nodes
 - ``f``: Frame selected nodes
+- ``t``: Create a "transform" node
+- ``ctrl`` + ``g``: Group selected nodes
