@@ -1,8 +1,9 @@
-OMTK2 Node Editor is built to replace Maya native implementation. The NodeGraphWidget use [pyflowgraph](https://github.com/EricTRocks/pyflowgraph) to display nodes, attributes and connections.
-It use a NodeGraphModel generaly used as a singleton to store scene informations.
+OMTK2 Node Editor is built to replace Maya native implementation. 
+The NodeGraphWidget use [pyflowgraph](https://github.com/EricTRocks/pyflowgraph) to display nodes, attributes and connections.
+It use a NodeGraphRegistry generaly used as a singleton to store scene informations.
 Multiple NodeGraphController bound to this model can interact with multiples NodeGraphView.
 
-- The NodeGraphModel is a singleton to store the scene cache.
+- The NodeGraphRegistry is a singleton to store the scene cache.
 - The NodeGraphController handle what is displayed.
 - The NodeGraphView is a QWidget.
 - The NodeGraphWidget include the View and other additional helper widgets.
@@ -14,7 +15,7 @@ Example: Using NodeGraphView
 
     win = QtWidgets.QMainWindow()
     view = widget_nodegraph.NodeGraphView()
-    model = widget_nodegraph.NodeGraphModel()
+    model = widget_nodegraph.NodeGraphRegistry()
     ctrl = widget_nodegraph.NodeGraphController(model)
     win.setCentralWidget(view)
     win.show()

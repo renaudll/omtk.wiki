@@ -1,7 +1,6 @@
-Welcome to the omtk wiki!
-
-omtk is a lightweight rigging framework that provide a node encapsulation adapter to Maya.
-Use the included rig definitions or write your own!
+OMTK stands for Open Maya Toolkit.
+The goal of the project is to provide a tool that aid in component-oriented rigging.
+Under a flexible MIT license, use the built-in rig definitions or write your own!
 
 [[images/screenshot.png]]
 
@@ -45,6 +44,8 @@ To display the node editor
 You can run OMTK unit-tests through maya python interpreter.
 
     mayapy omtk/tests/run.py
+    
+[[images/run_tests.png]]
 
 # Understanding
 
