@@ -2,6 +2,9 @@ OMTK stands for Open Maya Toolkit.
 The goal of the project is to provide a tool that aid in component-oriented rigging.
 Under a flexible MIT license, use the built-in rig definitions or write your own!
 
+OMTK1 (master branch) is stable and is used in production.
+OMTK2 (omtk2 branch) is unstable and not suitable for production.
+
 [[images/screenshot.png]]
 
 # Abstract
