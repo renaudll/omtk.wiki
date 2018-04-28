@@ -15,16 +15,16 @@ Then, add the path to the path to that location to the OMTK_PLUGINS environment 
 Any modules or rigs that you will define in this hierarchy will be added to OMTK library.
 
 Here's a basic example of a module implementation.
-
 Located at {location}/omtk/modules/FlyingSaucer.py
 
-   from omtk.core.classModule import Module
-   
-   class FlyingSaucer(Module):
-       pass
 
-   def register_plugin():
-       return FlyingSaucer
+    from omtk.core.classModule import Module
+
+    class FlyingSaucer(Module):
+        pass
+
+    def register_plugin():
+        return FlyingSaucer`
 
 Defining a register_plugin function that return your module class definition is the only prerequisite to have your plugin running.
 
