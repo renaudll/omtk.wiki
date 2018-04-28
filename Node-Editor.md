@@ -10,23 +10,21 @@ Multiple NodeGraphController bound to this model can interact with multiples Nod
 
 Example: Using NodeGraphView
 
-    from omtk.qt_widgets import widget_nodegraph
+    from omtk.qt_widgets import nodegraph
     from omtk.vendor.Qt import QtCore, QtGui, QtWidgets
-
     win = QtWidgets.QMainWindow()
-    view = widget_nodegraph.NodeGraphView()
-    model = widget_nodegraph.NodeGraphRegistry()
-    ctrl = widget_nodegraph.NodeGraphController(model)
+    view = nodegraph.NodeGraphView()
+    model = nodegraph.NodeGraphModel()
+    ctrl = nodegraph.NodeGraphController(model=model, view=view)
     win.setCentralWidget(view)
     win.show()
 
 Example: Using NodeGraphWidget
 
-    from omtk.qt_widgets import widget_nodegraph
+    from omtk.qt_widgets import nodegraph
     from omtk.vendor.Qt import QtCore, QtGui, QtWidgets
-
     win = QtWidgets.QMainWindow()
-    widget = widget_nodegraph.NodeGraphWidget()
+    widget = nodegraph.NodeGraphWidget()
     win.setCentralWidget(widget)
     win.show()
     
