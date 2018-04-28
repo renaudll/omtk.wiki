@@ -2,6 +2,8 @@
 
 An node-base autorig that store itself in a network of maya nodes.
 
+Note that this functionality is broken in OMTK2 as focus is put on the NodeGraph.
+
 ## Example: creating a basic biped rig
 ```
 from pymel import core as pymel
