@@ -1,5 +1,5 @@
-A nomenclature is something that always vary from studios to studios.
-To handle that variation, omtk provide a Nomenclature class that can be customized to match all studio needs.
+Node naming is something that always vary from studios to studios.
+The Nomenclature provide a generic behavior that can customized to generate names.
 
 # Usage
 
