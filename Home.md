@@ -4,6 +4,19 @@ Under a flexible MIT license, use the built-in rig definitions or write your own
 
 [[images/screenshot.png]]
 
+# Abstract
+
+OMTK2 is the second iteration of a modular rigging framework. 
+OMTK1 goal was to build and unbuild parts of a rig in a non-destructive way.
+This worked well, however it put all the efforts in coding instead of rigging.
+For example, a prototype needed to be scripted to be usage by the system.
+
+OMTK2 fix this by using a more procedural approach. Instead using metadata to define the state of a rig, it use built-in functionality in Maya (namespaces) to represent a complex network of nodes as a single node with a public interface. All you need is a namespace, an "in" and an "out" node.
+
+This encapsulation workflow allow would rigger to take a prototype, define it's public interface and reuse it immediately. Combined with a publishing and update mecanism, this create a powerfull workflow similar to XSI ICE Compounds, Fabric Engine Subgraphs or Houdini Digital Assets. This workflow empower rigging and remove the need of scripting everything.
+
+There's also an unexpected advantage when working this way. Since the only information that exit the node are simple attribute datatypes (matrices), riggers can use all the tools they know like constraints while still having non-uniform scaling support for free since at the end everything is matrices.
+
 # Installation
 
 Fork and clone the repository using git.
@@ -31,11 +44,11 @@ If you change a .ui file you can rebuild them with:
 
 # Usage
 
-To display the main ui
+To display the main ui (broken atm)
 
     omtk.show()
 
-To display the node editor
+To display the node editor only
 
     omtk.run_macro('show_node_editor')
 
@@ -54,15 +67,10 @@ See the sub wikis for more information.
 
 # Recommendations
 
-Use middle-mouse drag to instantiate component in your scene.
-
-The following rules simplify the implementation of the system and must be respected for Omtk to work properly.
-
-- All influences are in a separated hierarchy.
-- All joints point toward the X axis, Z is their up axis. This mean the roll axis is always x and the primary axis is z. 
+- Use tab or middle-mouse drag to add node to the view.
+- Keep animation controllers and influences outside of the compound.
+- All joints should point toward the X axis and have Z as their up axis. (This give the best result with the default XYZ axis order)
 - The character should look toward the positive Z axis. 
-- Feets orientation and straight, always.
-- All python code should respect the PEP8 standards.
 - All nodes and attributes created in a Maya scene are in camelCase for better integration in Maya.
 
 # Credits
