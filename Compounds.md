@@ -22,3 +22,12 @@ You can then register the component using the following code:
 
     # compile and export to a published component
     component_factory.publish()
+
+
+For a network to be reconised as a Compound, it need to follow 3 conditions.
+
+1) The network need to be under a namespace. (ex: "compound:")
+2) The namespace must have a node named "inn" under it. This define the compound public input attributes.
+3) The namespace must have a node named "out" under it. This define the compound public output attributes.
+
+This simplistic approach ensure that you can take any existing setup and encapsulate it.
