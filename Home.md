@@ -4,7 +4,7 @@ Under a flexible MIT license, use the built-in rig definitions or write your own
 
 OMTK1 (master branch) is stable and is used in production.
 
-OMTK2 (omtk2 branch) is unstable and not suitable for production.
+OMTK2 (omtk2 branch) is a proof of concept and is not suitable for production.
 
 [[images/screenshot.png]]
 
