@@ -1,14 +1,10 @@
-OMTK stands for Open Maya Toolkit.
-The goal of the project is to provide a tool that aid in component-oriented rigging.
-Under a flexible MIT license, use the built-in rig definitions or write your own!
-
-> OMTK1 (master branch) is stable and is used in production.
->
-> OMTK2 (omtk2 branch) is a proof of concept and is not suitable for production.
-
 [[images/screenshot.png]]
 
-# Abstract
+# Description
+
+OMTK stands for Open Maya Toolkit.
+It is a generic tool that aid in compound-oriented rigging.
+Use the built-in compounds or write your own!
 
 OMTK2 is the second iteration of a modular rigging framework. 
 OMTK1 goal was to build and unbuild parts of a rig in a non-destructive way.
@@ -20,6 +16,16 @@ OMTK2 fix this by using a more procedural approach. Instead using metadata to de
 This encapsulation workflow allow would rigger to take a prototype, define it's public interface and reuse it immediately. Combined with a publishing and update mecanism, this create a powerfull workflow similar to XSI ICE Compounds, Fabric Engine Subgraphs or Houdini Digital Assets. This workflow empower rigging and remove the need of scripting everything.
 
 There's also an unexpected advantage when working this way. Since the only information that exit the node are simple attribute datatypes (matrices), riggers can use all the tools they know like constraints while still having non-uniform scaling support for free since at the end everything is matrices.
+
+# Status
+
+OMTK2 is a proof of concept and is not suitable for production use. 
+
+However OMTK was used in production for some time and is safe to use until OMTK2 reach maturity.
+
+# Contributing
+
+If you have any questions about the system or are interested to contribute, do not hesitate to contact me at sigmao[at]gmail[dot]com.
 
 # Installation
 
